@@ -1,0 +1,11 @@
+*.o
+*.d
+*.elf
+*.map
+*.list
+Debug/
+Release/
+__pycache__/
+*.pyc
+edgeprofile/
+cubews*/
